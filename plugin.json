@@ -1,0 +1,13 @@
+{
+  "id": "frenchAccents",
+  "name": "French Accents",
+  "description": "Pick French/Belgian accented characters and see their AltGr and Compose shortcuts",
+  "version": "1.0.0",
+  "author": "local",
+  "icon": "keyboard",
+  "type": "launcher",
+  "capabilities": ["clipboard"],
+  "component": "./FrenchAccents.qml",
+  "trigger": ":fr",
+  "permissions": ["settings_read"]
+}
